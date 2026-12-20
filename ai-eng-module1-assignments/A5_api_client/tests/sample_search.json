@@ -1,0 +1,26 @@
+{
+  "numFound": 3,
+  "start": 0,
+  "docs": [
+    {
+      "key": "/works/OL0001W",
+      "title": "Clean Code",
+      "author_name": ["Robert C. Martin"],
+      "first_publish_year": 2008
+    },
+    {
+      "key": "/works/OL0002W",
+      "title": "Clean Architecture",
+      "author_name": ["Robert C. Martin", "Kevlin Henney"],
+      "first_publish_year": 2017
+    },
+    {
+      "key": "/works/OL0003W",
+      "title": "Code Clean-up Notes"
+    },
+    {
+      "key": "/works/OL0004W",
+      "author_name": ["Nobody"]
+    }
+  ]
+}
