@@ -1,1 +1,0 @@
--- Part B: 10 queries about your own database. Question as a comment above each.

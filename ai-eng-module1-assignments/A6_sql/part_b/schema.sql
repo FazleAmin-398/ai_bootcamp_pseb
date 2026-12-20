@@ -1,1 +1,0 @@
--- Part B: your schema. CREATE TABLE statements first, then INSERTs.
